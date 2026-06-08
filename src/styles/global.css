@@ -2352,8 +2352,10 @@ body,
   display: none !important;
 }
 
-/* Hide site footer when setting up profile */
-.aimeasy-app:has(#screen-setting-up-profile.active) .site-footer {
+/* Hide site footer when setting up profile or on login/profile onboarding pages */
+.aimeasy-app:has(#screen-setting-up-profile.active) .site-footer,
+.aimeasy-app:has(#screen-google-auth.active) .site-footer,
+.aimeasy-app:has(#screen-profile.active) .site-footer {
   display: none !important;
 }
 
@@ -2363,6 +2365,35 @@ body,
 .aimeasy-app:has(#screen-intro.active) .adsense-banner,
 .aimeasy-app:has(#screen-intro.active) .site-footer {
   display: none !important;
+}
+
+/* ─── AUTHENTICATION PAGES LAYOUT (Stable Centering) ─── */
+.auth-page,
+#screen-google-auth,
+#screen-profile,
+#screen-setting-up-profile {
+  min-height: 100vh !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-direction: column !important;
+  padding: 24px !important;
+  box-sizing: border-box !important;
+  background: var(--bg) !important;
+  width: 100% !important;
+}
+
+.auth-page:not(.active),
+#screen-google-auth:not(.active),
+#screen-profile:not(.active),
+#screen-setting-up-profile:not(.active) {
+  display: none !important;
+}
+
+.auth-card {
+  width: 100% !important;
+  max-width: 460px !important;
+  box-sizing: border-box !important;
 }
 
 

@@ -287,8 +287,8 @@ Error generating stack: `+m.message+`
     </div>
   </div>
 </div>
-`,Jf=`<div class="screen" id="screen-google-auth">
-  <div class="google-auth-card">
+`,Jf=`<div class="screen auth-page" id="screen-google-auth">
+  <div class="google-auth-card auth-card">
     <div class="google-auth-logo">🔐</div>
     <div id="google-auth-role-tag" style="display:inline-flex;align-items:center;padding:4px 14px;border-radius:50px;font-size:0.8rem;font-weight:600;background:var(--primary-light);color:var(--primary);margin-bottom:0.8rem;">🎓 Student Login</div>
     <div class="google-auth-title" id="google-auth-title">Sign in as Student</div>
@@ -564,7 +564,7 @@ Error generating stack: `+m.message+`
   </main>
 
 </div>
-`,Yf=`<div class="screen" id="screen-profile" style="background:var(--bg);align-items:center;justify-content:center;flex-direction:column;padding:2rem;">
+`,Yf=`<div class="screen auth-page" id="screen-profile">
   <div class="profile-card">
     <div style="margin-bottom:0.4rem;">
       <div class="logo" style="margin-bottom:0.6rem;">
@@ -1159,7 +1159,7 @@ Error generating stack: `+m.message+`
 </div>
 
 
-`,Gf=`<div class="screen" id="screen-setting-up-profile" style="background:var(--bg); display:flex; align-items:center; justify-content:center; flex-direction:column; padding:2rem;">
+`,Gf=`<div class="screen auth-page" id="screen-setting-up-profile">
   <style>
     @keyframes loadingBar {
       0% { left: -50%; }
@@ -1171,7 +1171,7 @@ Error generating stack: `+m.message+`
       100% { transform: scale(0.95); opacity: 0.2; }
     }
   </style>
-  <div class="google-auth-card" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; padding: 3.5rem 2.5rem; box-shadow: 0 20px 50px rgba(79, 142, 247, 0.12); background: var(--surface); border-radius: var(--radius-xl); border: 1px solid var(--border); max-width: 420px; width: 90%;">
+  <div class="google-auth-card auth-card" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; padding: 3.5rem 2.5rem; box-shadow: 0 20px 50px rgba(79, 142, 247, 0.12); background: var(--surface); border-radius: var(--radius-xl); border: 1px solid var(--border);">
     <!-- Premium Avatar/Logo -->
     <div style="position: relative; width: 80px; height: 80px;">
       <div style="position: absolute; inset: -10px; border: 4px solid var(--primary-light); border-radius: 50%; animation: pulseRing 2.5s infinite ease-in-out;"></div>
